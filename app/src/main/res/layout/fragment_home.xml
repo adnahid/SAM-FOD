@@ -1,0 +1,1559 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragmentlayout.HomeFragment"
+    android:background="@color/toolbarColor"
+    android:id="@+id/motherLayout"
+
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <!-- top layout -->
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:src="@drawable/homeshapelayout"
+                        />
+
+
+                </RelativeLayout>
+
+                <!-- ========= top Item layout ========= -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="8dp"
+                    >
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/prisedentMsg"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        app:cardCornerRadius="8dp"
+                        android:elevation="5dp"
+                        android:backgroundTint="#3FE6EC"
+                        tools:context=".MainActivity"
+                        android:layout_weight="1"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:layout_marginEnd="5dp"
+                        >
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginEnd="5dp"
+                            >
+
+
+                            <ImageView
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:src="@drawable/person"
+                                android:layout_gravity="center"
+                                android:layout_margin="1dp"
+                                android:padding="2dp"
+                                />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textSize="15sp"
+                                android:text="সভাপতির বার্তা"
+                                android:layout_gravity="center_vertical"
+                                android:textStyle="bold"
+                                android:textColor="@color/white"
+                                android:layout_marginStart="5dp"
+                                />
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        app:cardCornerRadius="8dp"
+                        android:elevation="5dp"
+                        android:backgroundTint="#84A3A4"
+                        tools:context=".MainActivity"
+                        android:layout_weight="1"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        >
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginEnd="5dp"
+                            >
+
+
+                            <ImageView
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:src="@drawable/person"
+                                android:layout_gravity="center"
+                                android:layout_margin="1dp"
+                                android:padding="2dp"
+                                />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textSize="15sp"
+                                android:text="সদস্য বৃন্দ"
+                                android:layout_gravity="center"
+                                android:textStyle="bold"
+                                android:textColor="@color/white"
+                                android:layout_marginStart="5dp"
+                                />
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+
+                </LinearLayout>
+
+                <!-- =========  top Item layout ========= -->
+
+
+                <!-- ========= Emergency Service ========= -->
+
+
+
+
+
+                <!-- =========  Emergency Service ========= -->
+
+
+                <!-- ========= Upzila sheba layout========= -->
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginEnd="5dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="3dp">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:layout_width="25dp"
+                                android:layout_height="25dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/person"
+                                app:civ_border_color="#36F3E8E8"
+                                app:civ_border_width="2dp" />
+
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="5dp"
+                                android:text="উপজেলা সেবা"
+                                android:textColor="#000000"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="5dp"
+                            android:orientation="vertical">
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag"
+                                    >
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/informationUpzilaCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="উপজেলা তথ্য"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/upPersonCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+                                            <ImageView
+                                                android:id="@+id/OfficerImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="উপজেলা অফিসার"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/tannaPoliceCardView"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:id="@+id/policeImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="থানা/পুলিশ"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/vathaCardView"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="ভাতা"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/postOfficeCardView"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+
+                                            <ImageView
+                                                android:id="@+id/postOfficeImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="পোস্ট অফিস"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/polyCurrentCardView"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+
+                                            <ImageView
+                                                android:id="@+id/polyImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="পল্লী বিদ্যুৎ"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+
+                        <!-- ========= Nagorik sheba layout========= -->
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginEnd="5dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="3dp">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:layout_width="25dp"
+                                android:layout_height="25dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/person"
+                                app:civ_border_color="#36F3E8E8"
+                                app:civ_border_width="2dp" />
+
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="5dp"
+                                android:text="নাগরিক সেবা"
+                                android:textColor="#000000"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="3dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="3dp"
+                            android:orientation="vertical">
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/bankBimahCardView"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:id="@+id/bankImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person" />
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="আর্থিক প্রতিষ্ঠান"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/kaziCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+
+                                            <ImageView
+                                                android:id="@+id/kaziOfficeImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="কাজী অফিস"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="রেন্ট এ কার"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/repoterCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+                                            <ImageView
+                                                android:id="@+id/repoterImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="সাংবাদিক"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/lowerCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="আইনজীবী"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/writterCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="দলীল লেখক"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold" />
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/internetCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="ইন্টারনেট"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/fireServiceCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:id="@+id/fierServiceImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="ফায়ার সার্ভিস"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/jobs"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="চাকুরি খুঁজুন"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="horizontal"
+                                android:weightSum="3">
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="বিউটি পার্লার"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/traningCenter"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+                                            <ImageView
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="ট্রেনিং সেন্টার"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="80dp"
+                                    android:layout_margin="1dp"
+                                    android:layout_weight="0.9"
+                                    android:background="@drawable/item_bag">
+
+                                    <androidx.cardview.widget.CardView
+                                        android:id="@+id/simCard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="1dp"
+                                        android:backgroundTint="#ffffff"
+                                        android:clickable="true"
+                                        android:focusable="true"
+                                        android:foreground="?android:attr/selectableItemBackground"
+                                        app:cardCornerRadius="8dp">
+
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center_vertical"
+                                            android:layout_margin="4dp"
+                                            android:orientation="vertical">
+
+
+                                            <ImageView
+                                                android:id="@+id/simCodeImage"
+                                                android:layout_width="55dp"
+                                                android:layout_height="40dp"
+                                                android:layout_gravity="center_horizontal"
+                                                android:padding="2dp"
+                                                android:src="@drawable/person"/>
+
+                                            <TextView
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:layout_gravity="center_horizontal"
+                                                android:layout_marginTop="1dp"
+                                                android:text="সিম কোড"
+                                                android:textColor="#000000"
+                                                android:textSize="8sp"
+                                                android:textStyle="bold"/>
+
+                                        </LinearLayout>
+
+                                    </androidx.cardview.widget.CardView>
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+
+                        <!-- ========= Nagorik sheba layout========= -->
+
+
+                    </LinearLayout>
+
+                </RelativeLayout>
+
+                <!-- ========= Upzila sheba layout========= -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    >
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="3dp">
+
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/person"
+                            app:civ_border_color="#36F3E8E8"
+                            app:civ_border_width="2dp" />
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="জরুরী সেবা"
+                            android:textColor="#000000"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginStart="8dp"
+                        >
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/hospitalCard"
+                            android:layout_width="0dp"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="8dp"
+                            android:elevation="5dp"
+                            android:backgroundTint="#3FE6EC"
+                            tools:context=".MainActivity"
+                            android:layout_weight="1"
+                            android:foreground="?android:attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:layout_marginEnd="5dp"
+                            >
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="5dp"
+                                >
+
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/person"
+                                    android:layout_gravity="center"
+                                    android:layout_margin="1dp"
+                                    android:padding="2dp"
+                                    />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textSize="15sp"
+                                    android:text="হাসপাতাল"
+                                    android:layout_gravity="center_vertical"
+                                    android:textStyle="bold"
+                                    android:textColor="@color/white"
+                                    android:layout_marginStart="5dp"
+                                    />
+                            </LinearLayout>
+
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/ambulanceCardView"
+                            android:layout_width="0dp"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="8dp"
+                            android:elevation="5dp"
+                            android:backgroundTint="#84A3A4"
+                            tools:context=".MainActivity"
+                            android:layout_weight="1"
+                            android:foreground="?android:attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            >
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="5dp"
+                                >
+
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/person"
+                                    android:layout_gravity="center"
+                                    android:layout_margin="1dp"
+                                    android:padding="2dp"
+                                    />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textSize="15sp"
+                                    android:text="অ্যাম্বুলেন্স"
+                                    android:layout_gravity="center"
+                                    android:textStyle="bold"
+                                    android:textColor="@color/white"
+                                    android:layout_marginStart="5dp"
+                                    />
+                            </LinearLayout>
+
+                        </androidx.cardview.widget.CardView>
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:clickable="true"
+                    app:cardCornerRadius="10dp"
+                    android:focusable="true"
+                    android:backgroundTint="#009688"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_marginBottom="15dp"
+                    android:layout_marginTop="5dp"
+                    >
+
+                    <RelativeLayout
+                        android:id="@+id/middleRelativeLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        >
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            >
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:weightSum="2"
+                                android:padding="3dp"
+                                android:gravity="center"
+                                >
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="0dp"
+                                    android:layout_height="140dp"
+                                    android:backgroundTint="#BCC2C5"
+                                    android:layout_weight="0.6"
+                                    android:foreground="?android:attr/selectableItemBackground"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    app:cardCornerRadius="10dp"
+                                    android:layout_margin="6dp"
+                                    >
+
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:layout_gravity="center_vertical"
+                                        >
+
+                                        <de.hdodenhof.circleimageview.CircleImageView
+                                            android:layout_width="55dp"
+                                            android:layout_height="40dp"
+                                            android:padding="1dp"
+                                            android:src="@color/cardview_dark_background"
+                                            app:civ_border_color="#36F3E8E8"
+                                            android:layout_gravity="center_horizontal"
+                                            android:scaleType="centerCrop"
+                                            />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textSize="10sp"
+                                            android:text="জরুরী নাম্বার"
+                                            android:textStyle="bold"
+                                            android:textColor="@color/black"
+                                            android:layout_marginTop="1dp"
+                                            android:layout_gravity="center_horizontal"
+                                            />
+                                    </LinearLayout>
+
+                                </androidx.cardview.widget.CardView>
+
+
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="0dp"
+                                    android:layout_height="140dp"
+                                    android:backgroundTint="#BCC2C5"
+                                    android:layout_weight="0.6"
+                                    android:foreground="?android:attr/selectableItemBackground"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    app:cardCornerRadius="10dp"
+                                    android:layout_margin="6dp"
+                                    >
+
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:layout_gravity="center_vertical"
+                                        >
+
+                                        <de.hdodenhof.circleimageview.CircleImageView
+                                            android:layout_width="55dp"
+                                            android:layout_height="40dp"
+                                            android:padding="1dp"
+                                            android:src="@color/cardview_dark_background"
+                                            app:civ_border_color="#36F3E8E8"
+                                            android:layout_gravity="center_horizontal"
+                                            android:scaleType="centerCrop"
+                                            />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textSize="10sp"
+                                            android:text="জরুরী প্রয়োজনে"
+                                            android:textStyle="bold"
+                                            android:textColor="@color/black"
+                                            android:layout_marginTop="1dp"
+                                            android:layout_gravity="center_horizontal"
+                                            />
+                                    </LinearLayout>
+
+                                </androidx.cardview.widget.CardView>
+
+
+                            </LinearLayout>
+
+
+
+
+
+
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                </androidx.cardview.widget.CardView>
+
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

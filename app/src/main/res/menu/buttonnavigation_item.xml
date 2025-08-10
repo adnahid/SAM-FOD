@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <group
+        android:id="@+id/group"
+        >
+
+    <item android:id="@+id/home"
+        android:title="হোম"
+        android:icon="@drawable/person"
+        android:checkable="true"
+        >
+    </item>
+
+        <item android:id="@+id/foundationHistory"
+            android:title="Foudation History"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+        <item android:id="@+id/appsDetails"
+            android:title="অ্যাপস সম্পর্কে"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+
+    </group>
+
+
+
+    <group
+        android:id="@+id/group3rd"
+        >
+
+
+        <item android:id="@+id/contact"
+            android:title="প্রয়োজনে যোগাযোগ"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+        <item android:id="@+id/abs"
+            android:title="বিজ্ঞাপন দিন"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+    </group>
+
+
+    <group
+       android:id="@+id/group2nd"
+        >
+
+
+
+
+        <item android:id="@+id/mySelf"
+            android:title="ডেভোলপার"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+
+        <item android:id="@+id/share"
+            android:title="শেয়ার করুন"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+        <item android:id="@+id/rate"
+            android:title="রিভিউ দিন"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+    </group>
+
+
+    <group
+        android:id="@+id/group4th"
+        >
+        <item android:id="@+id/policy"
+            android:title="প্রাইভেসি পলিসি"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+
+        <item android:id="@+id/updateCheak"
+            android:title="অ্যাপ আপডেট চেক"
+            android:icon="@drawable/person"
+            android:checkable="true"
+            >
+        </item>
+    </group>
+
+
+
+</menu>
